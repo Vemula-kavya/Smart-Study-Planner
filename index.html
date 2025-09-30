@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Smart Study Planner</h1>
+
+    <div class="controls">
+      <input id="subject" placeholder="Subject (e.g. Math)" />
+      <input id="task" placeholder="Task description (e.g. Chapter 5 exercise)" />
+      <input id="deadline" type="date" />
+      <input id="reminder" type="datetime-local" />
+      <button id="addBtn">Add Task</button>
+    </div>
+
+    <div class="top-row">
+      <div class="progress">
+        <p>Progress</p>
+        <div class="progress-bar"><div id="progress-fill"></div></div>
+        <p id="progress-text">0 / 0</p>
+      </div>
+
+      <div class="actions">
+        <button id="notify-perm">Enable Notifications</button>
+        <button id="clearAll">Clear All</button>
+      </div>
+    </div>
+
+    <section class="lists">
+      <div class="task-list-card">
+        <h2>All Tasks</h2>
+        <ul id="task-list"></ul>
+      </div>
+
+      <div class="timeline-card">
+        <h2>Timeline (Upcoming)</h2>
+        <ul id="timeline-list"></ul>
+      </div>
+    </section>
+
+    <footer>
+      <small>Data stored locally in your browser (localStorage). Reminders require the page open for scheduled notifications.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
